@@ -1,7 +1,7 @@
 import json
 
 class ScoreLevel:
-    def init(self, score: int):
+    def __init__(self, score: int):
         self.score = score
         self.level = ""
 
@@ -33,4 +33,4 @@ def handler(request):
             "Content-Type": "application/json"
         },
         "body": json.dumps(result)
-    } 
+    }
